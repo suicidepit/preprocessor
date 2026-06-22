@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: quant-insight-agent
+Version: 0.1.0
+Summary: Python-only MVP for ingesting hedge fund documents and extracting finance-oriented insights.
+Requires-Python: >=3.9
+Requires-Dist: pypdf>=4.2.0
+Requires-Dist: spacy<4.0,>=3.7
+Requires-Dist: spacy-lookups-data>=1.0.5

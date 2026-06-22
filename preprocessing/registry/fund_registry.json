@@ -1,0 +1,166 @@
+{
+  "funds": [
+    {
+      "name": "Citadel",
+      "language": "en",
+      "enabled": true,
+      "notes": "Official insights page is behind Cloudflare and may block non-browser requests.",
+      "sources": [
+        {
+          "url": "https://www.citadel.com/insights/",
+          "kind": "page_with_links",
+          "allowed_domains": ["citadel.com"],
+          "include_patterns": ["/insights/", ".pdf"],
+          "max_links": 2
+        }
+      ]
+    },
+    {
+      "name": "Bridgewater Associates",
+      "language": "en",
+      "enabled": true,
+      "notes": "Verified official research page.",
+      "sources": [
+        {
+          "url": "https://www.bridgewater.com/research-and-insights/",
+          "kind": "page_with_links",
+          "allowed_domains": ["bridgewater.com"],
+          "include_patterns": ["/research-and-insights/", ".pdf"],
+          "max_links": 3
+        }
+      ]
+    },
+    {
+      "name": "AQR Capital Management",
+      "language": "en",
+      "enabled": true,
+      "notes": "Verified official insights page.",
+      "sources": [
+        {
+          "url": "https://www.aqr.com/Insights",
+          "kind": "page_with_links",
+          "allowed_domains": ["aqr.com"],
+          "include_patterns": ["/Insights/", ".pdf"],
+          "max_links": 3
+        }
+      ]
+    },
+    {
+      "name": "Man Group",
+      "language": "en",
+      "enabled": true,
+      "notes": "Verified official insights page.",
+      "sources": [
+        {
+          "url": "https://www.man.com/insights",
+          "kind": "page_with_links",
+          "allowed_domains": ["man.com"],
+          "include_patterns": ["/insights", ".pdf"],
+          "max_links": 3
+        }
+      ]
+    },
+    {
+      "name": "D. E. Shaw",
+      "language": "en",
+      "enabled": false,
+      "notes": "Research publication flow not seeded yet.",
+      "sources": []
+    },
+    {
+      "name": "Two Sigma",
+      "language": "en",
+      "enabled": false,
+      "notes": "Research publication flow not seeded yet.",
+      "sources": []
+    },
+    {
+      "name": "lupus alpha",
+      "language": "de",
+      "enabled": false,
+      "notes": "Official publication source needs manual review.",
+      "sources": []
+    },
+    {
+      "name": "feri",
+      "language": "de",
+      "enabled": false,
+      "notes": "Official publication source needs manual review.",
+      "sources": []
+    },
+    {
+      "name": "dws",
+      "language": "de",
+      "enabled": true,
+      "notes": "Seeded from official insights page; needs live review.",
+      "sources": [
+        {
+          "url": "https://www.dws.com/en-us/insights/",
+          "kind": "page_with_links",
+          "allowed_domains": ["dws.com"],
+          "include_patterns": ["/insights/", ".pdf"],
+          "max_links": 2
+        }
+      ]
+    },
+    {
+      "name": "Allianz Global Investors",
+      "language": "de",
+      "enabled": true,
+      "notes": "Seeded from official insights page; needs live review.",
+      "sources": [
+        {
+          "url": "https://www.allianzgi.com/en/insights",
+          "kind": "page_with_links",
+          "allowed_domains": ["allianzgi.com"],
+          "include_patterns": ["/insights", ".pdf"],
+          "max_links": 2
+        }
+      ]
+    },
+    {
+      "name": "union investment",
+      "language": "de",
+      "enabled": false,
+      "notes": "Official publication source needs manual review.",
+      "sources": []
+    },
+    {
+      "name": "quoniam asset management",
+      "language": "de",
+      "enabled": true,
+      "notes": "Seeded from official insights page; needs live review.",
+      "sources": [
+        {
+          "url": "https://www.quoniam.com/en/insights/",
+          "kind": "page_with_links",
+          "allowed_domains": ["quoniam.com"],
+          "include_patterns": ["/insights/", ".pdf"],
+          "max_links": 2
+        }
+      ]
+    },
+    {
+      "name": "acatis investment",
+      "language": "de",
+      "enabled": false,
+      "notes": "Official publication source needs manual review.",
+      "sources": []
+    },
+    {
+      "name": "Flossbach von Storch",
+      "language": "de",
+      "enabled": true,
+      "notes": "Seeded from official insights page; needs live review.",
+      "sources": [
+        {
+          "url": "https://www.flossbachvonstorch.com/en/insights/",
+          "kind": "page_with_links",
+          "allowed_domains": ["flossbachvonstorch.com"],
+          "include_patterns": ["/insights/", ".pdf"],
+          "max_links": 2
+        }
+      ]
+    }
+  ]
+}

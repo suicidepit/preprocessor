@@ -1,0 +1,2 @@
+[console_scripts]
+quant-agent = quant_insight_agent.cli:main
